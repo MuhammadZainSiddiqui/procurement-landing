@@ -3,7 +3,7 @@ import { Check } from 'lucide-react'
 type Props = {
   id?: string
   imagePosition: 'left' | 'right'
-  bgColor: 'white' | 'secondary'
+  bgColor: 'white' | 'gray'
   title: string
   description: string
   benefits: string[]
@@ -23,7 +23,7 @@ export default function SplitSection({
   imageSrc,
   imageAlt = '',
 }: Props) {
-  const sectionBg = bgColor === 'secondary' ? 'bg-secondary' : 'bg-white'
+  const sectionBg = bgColor === 'gray' ? 'bg-gray-100' : 'bg-white'
   const isImageLeft = imagePosition === 'left'
 
   return (
@@ -52,8 +52,8 @@ export default function SplitSection({
             <ul className="mt-8 space-y-3">
               {benefits.map((benefit) => (
                 <li key={benefit} className="flex gap-3">
-                  <span className="mt-0.5 inline-flex h-6 w-6 items-center justify-center rounded-full bg-primary/10">
-                    <Check className="h-4 w-4 text-primary" aria-hidden="true" />
+                  <span className="mt-0.5 inline-flex h-6 w-6 items-center justify-center rounded-full bg-blue-600/10">
+                    <Check className="h-4 w-4 text-blue-600" aria-hidden="true" />
                   </span>
                   <span className="text-sm leading-relaxed text-slate-700">
                     {benefit}
@@ -65,7 +65,7 @@ export default function SplitSection({
             <div className="mt-10">
               <a
                 href="#contact"
-                className="inline-flex items-center justify-center rounded-md bg-primary px-6 py-3 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-blue-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+                className="inline-flex items-center justify-center rounded-md bg-blue-600 px-6 py-3 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-blue-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600"
               >
                 {ctaText}
               </a>

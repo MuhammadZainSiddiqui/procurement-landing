@@ -55,7 +55,7 @@ export default function Footer() {
   return (
     <footer id="contact" className="bg-[#001A4D] py-16" aria-label="Footer">
       <div className="mx-auto max-w-7xl px-4">
-        <div className="grid gap-10 md:grid-cols-5">
+        <div className="grid grid-cols-2 gap-10 md:grid-cols-5">
           {columns.map((col) => (
             <div key={col.title}>
               <h3 className="text-sm font-bold tracking-wide text-white">
@@ -76,7 +76,7 @@ export default function Footer() {
             </div>
           ))}
 
-          <div>
+          <div className="col-span-2 md:col-span-1">
             <h3 className="text-sm font-bold tracking-wide text-white">Contact</h3>
             <ul className="mt-4 space-y-3 text-sm text-slate-300">
               <li>
@@ -120,11 +120,11 @@ export default function Footer() {
                   id="newsletter-email"
                   type="email"
                   placeholder="Email address"
-                  className="flex-1 rounded-md border border-white/10 bg-white/10 px-4 py-2 text-sm text-white placeholder:text-white/60 focus:outline-none focus:ring-2 focus:ring-accent"
+                  className="flex-1 rounded-md border border-white/10 bg-white/10 px-4 py-2 text-sm text-white placeholder:text-white/60 focus:outline-none focus:ring-2 focus:ring-orange-600"
                 />
                 <button
                   type="submit"
-                  className="inline-flex items-center justify-center rounded-md bg-accent px-6 py-2 text-sm font-semibold text-white transition-colors hover:bg-orange-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+                  className="inline-flex items-center justify-center rounded-md bg-orange-600 px-6 py-2 text-sm font-semibold text-white transition-colors hover:bg-orange-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
                 >
                   Subscribe
                 </button>

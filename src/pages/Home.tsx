@@ -121,7 +121,7 @@ export default function Home() {
         <SplitSection
           id="operating-model"
           imagePosition="left"
-          bgColor="secondary"
+          bgColor="gray"
           title="Build a procurement operating model your teams will actually use"
           description="From policy to process to performance management, we help you simplify procurement and embed ways of working that drive compliance and speed."
           benefits={[
@@ -136,9 +136,8 @@ export default function Home() {
         />
 
         <InsightsCarousel />
-        
+
         <IndustryTiles />
-        <ContactStrip />
       </main>
       <Footer />
     </div>

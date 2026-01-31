@@ -36,7 +36,7 @@ export default function FeatureRow() {
           {features.map((feature) => (
             <div
               key={feature.title}
-              className="rounded-lg bg-primary p-8 text-white shadow-sm transition duration-300 hover:scale-[1.02] hover:shadow-lg"
+              className="rounded-lg bg-blue-600 p-8 text-white shadow-sm transition duration-300 hover:scale-105 hover:shadow-lg"
             >
               <feature.icon className="h-10 w-10 text-white" aria-hidden="true" />
               <h3 className="mt-6 text-xl font-bold tracking-tight">

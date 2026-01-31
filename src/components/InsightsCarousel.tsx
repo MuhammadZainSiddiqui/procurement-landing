@@ -56,7 +56,7 @@ export default function InsightsCarousel() {
                 key={insight.title}
                 className="min-w-[280px] flex-1 overflow-hidden rounded-lg bg-white shadow-sm transition-shadow duration-300 hover:shadow-md md:min-w-0"
               >
-                <div className="border-t-4 border-accent">
+                <div className="border-t-4 border-orange-600">
                   <img
                     src={insight.imageSrc}
                     alt={insight.title}
@@ -73,7 +73,7 @@ export default function InsightsCarousel() {
                   </p>
                   <a
                     href="#"
-                    className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-accent transition-colors hover:text-orange-700"
+                    className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-orange-600 transition-colors hover:text-orange-700"
                   >
                     Learn More <ArrowRight className="h-4 w-4" aria-hidden="true" />
                   </a>

@@ -33,7 +33,7 @@ export default function Header() {
           className="text-lg font-bold tracking-tight text-slate-900"
           aria-label="Besong Procurement Consulting"
         >
-          Besong<span className="text-primary">.</span>
+          Besong<span className="text-blue-600">.</span>
         </a>
 
         <nav className="hidden items-center gap-8 md:flex" aria-label="Primary">
@@ -51,7 +51,7 @@ export default function Header() {
         <div className="hidden items-center gap-3 md:flex">
           <a
             href="#contact"
-            className="inline-flex items-center justify-center rounded-md bg-primary px-5 py-2 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-blue-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+            className="inline-flex items-center justify-center rounded-md bg-blue-600 px-5 py-2 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-blue-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600"
           >
             Contact Us
           </a>
@@ -87,7 +87,7 @@ export default function Header() {
 
           <a
             href="#contact"
-            className="mt-2 inline-flex items-center justify-center rounded-md bg-primary px-5 py-2 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-blue-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+            className="mt-2 inline-flex items-center justify-center rounded-md bg-blue-600 px-5 py-2 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-blue-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600"
             onClick={() => setMobileOpen(false)}
           >
             Contact Us

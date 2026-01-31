@@ -19,23 +19,23 @@ export default function ContactStrip() {
             <div className="space-y-3">
               <a
                 href="mailto:hello@besong.co"
-                className="flex items-center justify-between gap-4 rounded-md bg-secondary px-4 py-3 text-sm font-semibold text-slate-900 transition-colors hover:bg-slate-100"
+                className="flex items-center justify-between gap-4 rounded-md bg-gray-100 px-4 py-3 text-sm font-semibold text-slate-900 transition-colors hover:bg-slate-100"
               >
                 <span className="flex items-center gap-2">
-                  <Mail className="h-5 w-5 text-primary" aria-hidden="true" />
+                  <Mail className="h-5 w-5 text-blue-600" aria-hidden="true" />
                   hello@besong.co
                 </span>
-                <span className="text-primary">Email</span>
+                <span className="text-blue-600">Email</span>
               </a>
               <a
                 href="tel:+15551234567"
-                className="flex items-center justify-between gap-4 rounded-md bg-secondary px-4 py-3 text-sm font-semibold text-slate-900 transition-colors hover:bg-slate-100"
+                className="flex items-center justify-between gap-4 rounded-md bg-gray-100 px-4 py-3 text-sm font-semibold text-slate-900 transition-colors hover:bg-slate-100"
               >
                 <span className="flex items-center gap-2">
-                  <Phone className="h-5 w-5 text-primary" aria-hidden="true" />
+                  <Phone className="h-5 w-5 text-blue-600" aria-hidden="true" />
                   +1 (555) 123-4567
                 </span>
-                <span className="text-primary">Call</span>
+                <span className="text-blue-600">Call</span>
               </a>
             </div>
           </div>

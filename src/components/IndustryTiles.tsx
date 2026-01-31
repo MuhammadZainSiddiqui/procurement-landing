@@ -57,7 +57,7 @@ export default function IndustryTiles() {
               imageSrc={industry.imageSrc}
               imageClassName="transition duration-300 group-hover:brightness-110"
               overlayClassName="bg-black/40 transition duration-300 group-hover:bg-black/30"
-              className="group aspect-square rounded-lg shadow-sm transition duration-300 hover:scale-[1.03]"
+              className="group aspect-square rounded-lg shadow-sm transition duration-300 hover:scale-105"
             >
               <div className="flex h-full w-full items-center justify-center p-2">
                 <span className="text-center text-sm font-bold tracking-tight text-white">

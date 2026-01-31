@@ -6,7 +6,7 @@ export default function Hero() {
       <ImageBackgroundSection
         className="isolate bg-slate-900"
         imageSrc="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=2000&q=80"
-        overlayClassName="bg-primary/60"
+        overlayClassName="bg-blue-600/60"
       >
         <div className="mx-auto max-w-7xl px-4 py-24 md:py-32">
           <div className="max-w-2xl">
@@ -25,7 +25,7 @@ export default function Hero() {
             <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
               <a
                 href="#contact"
-                className="inline-flex items-center justify-center rounded-md bg-accent px-6 py-3 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-orange-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+                className="inline-flex items-center justify-center rounded-md bg-orange-600 px-6 py-3 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-orange-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
               >
                 Get a Proposal
               </a>
